@@ -1,0 +1,18 @@
+{
+    "model": "Nothing Phone 2",
+    "brand": "nothing",
+    "manufacturer": "nothing",
+    "fingerprint": "nothing/nothing phone 2/nothing phone 2:13/TP1A.223948.2:user/release-keys",
+    "serial": "DDF6DFD724FB",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "nothing phone 2",
+    "product": "nothing phone 2_XX",
+    "androidId": "94c61b3c50a8ccc9",
+    "macAddress": "cc:aa:bf:44:e3:71",
+    "ssid": "Home_Wifi",
+    "mccMnc": "23415",
+    "imsi": "310260967456882",
+    "phoneNumber": "+12934488668",
+    "batteryLevel": 86
+}

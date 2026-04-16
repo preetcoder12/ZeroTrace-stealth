@@ -1,0 +1,18 @@
+{
+    "model": "Xperia 1 V",
+    "brand": "sony",
+    "manufacturer": "sony",
+    "fingerprint": "sony/xperia 1 v/xperia 1 v:13/TP1A.240542.7:user/release-keys",
+    "serial": "7D09B65BFD7A",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "xperia 1 v",
+    "product": "xperia 1 v_XX",
+    "androidId": "c18e3b6088a44df6",
+    "macAddress": "bc:e8:b3:dc:a6:14",
+    "ssid": "Starbucks",
+    "mccMnc": "310260",
+    "imsi": "310260702701504",
+    "phoneNumber": "+19883058692",
+    "batteryLevel": 50
+}

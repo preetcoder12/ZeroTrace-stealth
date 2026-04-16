@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.devicehide.app-merged_res-31:/layout_item_app.xml.flat",
+        "source": "com.devicehide.app-main-33:/layout/item_app.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.devicehide.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.devicehide.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/layout_activity_virtual_host.xml.flat",
+        "source": "com.devicehide.app-main-33:/layout/activity_virtual_host.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.devicehide.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.devicehide.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.devicehide.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/xml_backup_rules.xml.flat",
+        "source": "com.devicehide.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.devicehide.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.devicehide.app-main-33:/layout/activity_main.xml"
+    }
+]

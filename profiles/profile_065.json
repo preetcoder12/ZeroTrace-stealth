@@ -1,0 +1,18 @@
+{
+    "model": "Xperia 1 V",
+    "brand": "sony",
+    "manufacturer": "sony",
+    "fingerprint": "sony/xperia 1 v/xperia 1 v:13/TP1A.225374.15:user/release-keys",
+    "serial": "C929BBDAC750",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "xperia 1 v",
+    "product": "xperia 1 v_XX",
+    "androidId": "34831414ce499dc7",
+    "macAddress": "66:41:ee:bf:c2:2d",
+    "ssid": "Airport_Free",
+    "mccMnc": "310260",
+    "imsi": "310260498192627",
+    "phoneNumber": "+18298060295",
+    "batteryLevel": 63
+}

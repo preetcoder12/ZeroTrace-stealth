@@ -1,0 +1,18 @@
+{
+    "model": "SM-G998B",
+    "brand": "samsung",
+    "manufacturer": "samsung",
+    "fingerprint": "samsung/smg998b/smg998b:13/TP1A.235008.10:user/release-keys",
+    "serial": "627446106A58",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "smg998b",
+    "product": "smg998b_XX",
+    "androidId": "9ac00829531e542c",
+    "macAddress": "80:27:b0:e9:65:a6",
+    "ssid": "Home_Wifi",
+    "mccMnc": "310260",
+    "imsi": "310260448817194",
+    "phoneNumber": "+16201922709",
+    "batteryLevel": 41
+}

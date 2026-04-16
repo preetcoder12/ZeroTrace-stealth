@@ -1,0 +1,18 @@
+{
+    "model": "Pixel 7a",
+    "brand": "google",
+    "manufacturer": "google",
+    "fingerprint": "google/pixel 7a/pixel 7a:13/TP1A.230536.4:user/release-keys",
+    "serial": "34A1D9852CD6",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "pixel 7a",
+    "product": "pixel 7a_XX",
+    "androidId": "2edc05abb92848ce",
+    "macAddress": "8d:0d:ae:5a:32:0a",
+    "ssid": "Starbucks",
+    "mccMnc": "310260",
+    "imsi": "310260388836811",
+    "phoneNumber": "+16588875084",
+    "batteryLevel": 48
+}

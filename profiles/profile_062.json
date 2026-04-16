@@ -1,0 +1,18 @@
+{
+    "model": "Nothing Phone 2",
+    "brand": "nothing",
+    "manufacturer": "nothing",
+    "fingerprint": "nothing/nothing phone 2/nothing phone 2:13/TP1A.239190.3:user/release-keys",
+    "serial": "F339E7E244A6",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "nothing phone 2",
+    "product": "nothing phone 2_XX",
+    "androidId": "070ed69d642de319",
+    "macAddress": "d4:af:17:eb:61:36",
+    "ssid": "Office_Net",
+    "mccMnc": "23415",
+    "imsi": "310260867934711",
+    "phoneNumber": "+16487054719",
+    "batteryLevel": 77
+}

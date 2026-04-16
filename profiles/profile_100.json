@@ -1,0 +1,18 @@
+{
+    "model": "Pixel 7a",
+    "brand": "google",
+    "manufacturer": "google",
+    "fingerprint": "google/pixel 7a/pixel 7a:13/TP1A.229813.3:user/release-keys",
+    "serial": "D8130FBDA471",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "pixel 7a",
+    "product": "pixel 7a_XX",
+    "androidId": "5e2919c9eb997a52",
+    "macAddress": "ab:90:e2:67:27:6a",
+    "ssid": "Office_Net",
+    "mccMnc": "310260",
+    "imsi": "310260973547026",
+    "phoneNumber": "+12816081625",
+    "batteryLevel": 92
+}

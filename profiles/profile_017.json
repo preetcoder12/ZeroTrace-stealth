@@ -1,0 +1,18 @@
+{
+    "model": "OnePlus 12",
+    "brand": "oneplus",
+    "manufacturer": "oneplus",
+    "fingerprint": "oneplus/oneplus 12/oneplus 12:13/TP1A.236542.15:user/release-keys",
+    "serial": "CC691F3F848E",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "oneplus 12",
+    "product": "oneplus 12_XX",
+    "androidId": "8cdce448d295b1bb",
+    "macAddress": "b1:2f:35:52:c6:65",
+    "ssid": "Home_Wifi",
+    "mccMnc": "44010",
+    "imsi": "310260886501850",
+    "phoneNumber": "+17464299422",
+    "batteryLevel": 66
+}

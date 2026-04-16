@@ -1,0 +1,18 @@
+{
+    "model": "SM-G998B",
+    "brand": "samsung",
+    "manufacturer": "samsung",
+    "fingerprint": "samsung/smg998b/smg998b:13/TP1A.234398.9:user/release-keys",
+    "serial": "99B1EBA34741",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "smg998b",
+    "product": "smg998b_XX",
+    "androidId": "932a9e2be76daad9",
+    "macAddress": "3a:57:52:4e:cf:af",
+    "ssid": "Starbucks",
+    "mccMnc": "44010",
+    "imsi": "310260517561568",
+    "phoneNumber": "+15633642047",
+    "batteryLevel": 72
+}

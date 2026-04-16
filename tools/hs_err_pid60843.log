@@ -1,0 +1,703 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  SIGBUS (0xa) at pc=0x000000010f378874, pid=60843, tid=5635
+#
+# JRE version:  (25.0.1) (build )
+# Java VM: OpenJDK 64-Bit Server VM (25.0.1, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, bsd-aarch64)
+# Problematic frame:
+# V  [libjvm.dylib+0x38c874]  CodeHeap::allocate(unsigned long)+0x160
+#
+# No core dump will be written. Core dumps have been disabled. To enable core dumping, try "ulimit -c unlimited" before starting Java again
+#
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dcom.android.sdklib.toolsdir=/Users/officebox/Library/Android/sdk/cmdline-tools/latest com.android.sdklib.tool.sdkmanager.SdkManagerCli --list
+
+Host: "MacBookPro17,1" arm64, 8 cores, 8G, Darwin 25.3.0, macOS 26.3.1 (25D2128)
+Time: Thu Apr 16 22:26:25 2026 IST elapsed time: 0.027078 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000001057c7900):  JavaThread "Unknown thread" [_thread_in_vm, id=5635, stack(0x000000016b020000,0x000000016b223000) (2060K)]
+
+Stack: [0x000000016b020000,0x000000016b223000],  sp=0x000000016b222120,  free space=2056k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [libjvm.dylib+0x38c874]  CodeHeap::allocate(unsigned long)+0x160
+V  [libjvm.dylib+0x20e590]  CodeCache::allocate(unsigned int, CodeBlobType, bool, CodeBlobType)+0x80
+V  [libjvm.dylib+0x208d0c]  BufferBlob::create(char const*, unsigned int)+0x80
+V  [libjvm.dylib+0x81ef38]  initialize_stubs(StubGenBlobId, int, int, char const*, char const*, char const*)+0xb4
+V  [libjvm.dylib+0x81ee74]  StubRoutines::initialize_initial_stubs()+0x34
+V  [libjvm.dylib+0x3a767c]  init_globals()+0x60
+V  [libjvm.dylib+0x8797ec]  Threads::create_vm(JavaVMInitArgs*, bool*)+0x27c
+V  [libjvm.dylib+0x44c4d4]  JNI_CreateJavaVM+0x74
+C  [libjli.dylib+0x55d8]  JavaMain+0x100
+C  [libjli.dylib+0x8534]  ThreadJavaMain+0xc
+C  [libsystem_pthread.dylib+0x6c08]  _pthread_start+0x88
+
+siginfo: si_signo: 10 (SIGBUS), si_code: 1 (BUS_ADRALN), si_addr: 0x000000011ff3c000
+
+Registers:
+ x0=0x000000011ff3c000  x1=0x000000010fb3cc0a  x2=0xffffffffffffffe9  x3=0x0000000104fb0069
+ x4=0x000000000ab8cb81  x5=0x0000000000000020  x6=0xffffffffbfc007ff  x7=0xfffff0003ffff800
+ x8=0x0000000000000000  x9=0x000000011ff3c000 x10=0x0000000000000006 x11=0x0000000000000006
+x12=0x0000000000000000 x13=0x0000000000000000 x14=0x0000000105540aa8 x15=0x0000000abd034000
+x16=0x000000019e7c9380 x17=0x0000000abd0340c0 x18=0x0000000000000000 x19=0x00000001057c9ed0
+x20=0x00000000000000a9 x21=0x00000000000000a9 x22=0x0000000000000002 x23=0x00000001057c9ed0
+x24=0x000000010fb33000 x25=0x000000010fb122a8 x26=0x000000010fb3c9a2 x27=0x0000000104f3c000
+x28=0x00000001057bc7d0  fp=0x000000016b222160  lr=0x000000010f378860  sp=0x000000016b222120
+pc=0x000000010f378874 cpsr=0x0000000080001000
+
+Top of Stack: (sp=0x000000016b222120)
+0x000000016b222120:   000000010f960207 0000000000000001   ................
+0x000000016b222130:   000000016b222170 000000010f632644   p!"k....D&c.....
+0x000000016b222140:   0000000000000002 0000000000002a08   .........*......
+0x000000016b222150:   0000000000000001 0000000000000003   ................
+0x000000016b222160:   000000016b2221b0 000000010f1fa590   .!"k............
+0x000000016b222170:   0000000104f3c000 000000010f438460   ........`.C.....
+0x000000016b222180:   0000000000000002 000000010fb12278   ........x"......
+0x000000016b222190:   0000000000002a08 000000010f9ca3bd   .*..............
+0x000000016b2221a0:   000000010fbba3b0 0000000000002990   .........)......
+0x000000016b2221b0:   000000016b222200 000000010f1f4d0c   .""k.....M......
+0x000000016b2221c0:   00000001204cc000 0000000000000000   ..L ............
+0x000000016b2221d0:   0000000000000004 0000000000002710   .........'......
+0x000000016b2221e0:   0000000000000000 000000010fb3d2f0   ................
+0x000000016b2221f0:   000000010f9ca3bd 00000001057c7350   ........Ps|.....
+0x000000016b222200:   000000016b222540 000000010f80af38   @%"k....8.......
+0x000000016b222210:   0000000000008000 0000000000000580   ................
+0x000000016b222220:   0000000000000000 000000010550fa60   ........`.P.....
+0x000000016b222230:   000000010fb43150 0000000105508000   P1........P.....
+0x000000016b222240:   0000000000000000 000000010550db80   ..........P.....
+0x000000016b222250:   000000016b2222d0 000000019e5e4940   .""k....@I^.....
+0x000000016b222260:   000000000f000000 000000016b222388   .........#"k....
+0x000000016b222270:   0000000000000005 000000010fb19f78   ........x.......
+0x000000016b222280:   000000016b222300 000000010f479f34   .#"k....4.G.....
+0x000000016b222290:   0000000000000001 0000000000000000   ................
+0x000000016b2222a0:   0000000000000000 0000000000000000   ................
+0x000000016b2222b0:   000000010f98d7ed 000000000f000000   ................
+0x000000016b2222c0:   000000000f000000 d7b4aef8342e0039   ........9..4....
+0x000000016b2222d0:   00000000000f5acc 000000000f000000   .Z..............
+0x000000016b2222e0:   0000000007534000 000000000f000000   .@S.............
+0x000000016b2222f0:   0000000000590000 000000000753c000   ..Y.......S.....
+0x000000016b222300:   000000016b2224f0 000000010f1f9d24   .$"k....$.......
+0x000000016b222310:   000000016b222390 0000000000000052   .#"k....R.......
+
+Instructions: (pc=0x000000010f378874)
+  0x000000010f378774:   1f 01 14 6b 15 c1 94 1a 69 82 40 f9 28 c1 35 8b
+  0x000000010f378784:   6a 72 40 f9 1f 01 0a eb 69 00 00 54 00 00 80 d2
+  0x000000010f378794:   50 00 00 14 b4 7e 40 93 3f 01 08 eb 02 06 00 54
+  0x000000010f3787a4:   6a 42 40 f9 40 01 09 8b bf fa 03 71 a8 00 00 54
+  0x000000010f3787b4:   21 3e 00 90 21 04 2e 91 e2 03 14 aa 27 00 00 14
+  0x000000010f3787c4:   1f 14 00 38 48 01 08 8b 1f 00 08 eb 82 04 00 54
+  0x000000010f3787d4:   29 01 0a 8b 29 fd 03 91 82 06 00 d1 2a 3e 00 90
+  0x000000010f3787e4:   4a 09 2e 91 20 f9 03 d1 3f 01 08 eb 28 03 00 54
+  0x000000010f3787f4:   40 05 40 ad 42 0d 41 ad 02 0c 01 ad 00 04 00 ad
+  0x000000010f378804:   40 05 42 ad 42 0d 43 ad 02 0c 03 ad 00 04 02 ad
+  0x000000010f378814:   40 05 44 ad 42 0d 45 ad 02 0c 05 ad 00 04 04 ad
+  0x000000010f378824:   40 05 46 ad 42 39 c0 3d 43 e1 ce 3c 03 e0 8e 3c
+  0x000000010f378834:   01 88 06 ad 00 30 80 3d 2b f9 03 91 42 f8 03 d1
+  0x000000010f378844:   3f 01 08 eb e9 03 0b aa e3 fc ff 54 04 00 00 14
+  0x000000010f378854:   21 3e 00 90 21 08 2e 91 44 2c 17 94 68 82 40 f9
+  0x000000010f378864:   69 0a 40 f9 6a fa 40 b9 08 21 ca 9a 20 01 08 8b
+=>0x000000010f378874:   15 00 00 b9 28 00 80 52 08 10 00 39 68 82 40 f9
+  0x000000010f378884:   08 01 14 8b 68 82 00 f9 69 02 40 f9 6a 0e 40 f9
+  0x000000010f378894:   1f 00 09 eb c3 03 00 54 1f 00 0a eb 82 03 00 54
+  0x000000010f3788a4:   69 96 40 f9 6a 8e 40 f9 08 01 0a cb 6a fa 40 b9
+  0x000000010f3788b4:   08 21 ca 9a 3f 01 08 eb 28 81 88 9a 68 96 00 f9
+  0x000000010f3788c4:   68 3e 41 b9 08 05 00 11 68 3e 01 b9 00 20 00 91
+  0x000000010f3788d4:   fd 7b 44 a9 f4 4f 43 a9 f6 57 42 a9 ff 43 01 91
+  0x000000010f3788e4:   c0 03 5f d6 e8 a7 00 a9 e0 03 00 f9 20 30 00 d0
+  0x000000010f3788f4:   00 74 0d 91 22 30 00 d0 42 fc 0d 91 23 30 00 d0
+  0x000000010f378904:   63 6c 0f 91 c1 23 80 52 75 56 fb 97 e9 ab 00 a9
+  0x000000010f378914:   e0 03 00 f9 20 30 00 d0 00 74 0d 91 22 30 00 d0
+  0x000000010f378924:   42 fc 0d 91 23 30 00 d0 63 6c 0f 91 e1 25 80 52
+  0x000000010f378934:   6b 56 fb 97 f4 4f be a9 fd 7b 01 a9 fd 43 00 91
+  0x000000010f378944:   09 84 40 f9 c8 3c 00 d0 08 c1 0a 91 0b 01 40 f9
+  0x000000010f378954:   7f 01 01 eb 74 81 81 9a e9 02 00 b4 f3 03 00 aa
+  0x000000010f378964:   0c 00 80 d2 0a 00 80 d2 01 00 80 d2 08 80 40 f9
+
+
+Lock stack of current Java thread (top to bottom):
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x000000010fb5cac8, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+
+=>0x00000001057c7900 (exited) JavaThread "Unknown thread"    [_thread_in_vm, id=5635, stack(0x000000016b020000,0x000000016b223000) (2060K)]
+Total: 1
+
+Threads with active compile tasks:
+Total: 0
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x000000010fbba3b0] CodeCache_lock - owner thread: 0x00000001057c7900
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+UseCompressedClassPointers 1, UseCompactObjectHeaders 0
+Narrow klass pointer bits 32, Max shift 3
+Narrow klass base: 0xffffffffffffffff, Narrow klass shift: -1
+Encoding Range: [0xffffffffffffffff - 0x000000007fffffff), (2147483648 bytes)
+Klass Range:    [0x0000000000000000 - 0x0000000000000000), (0 bytes)
+Klass ID Range:  [4294967295 - 0) (1)
+No protection zone.
+
+GC Precious Log:
+<Not initialized>
+
+Dll operation events (1 events):
+Event: 0.023 Loaded shared library /opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home/lib/libjava.dylib
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (1 events):
+Event: 0.021 Protecting memory [0x000000016b020000,0x000000016b02c000] with protection modes 0
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x0000000104f28000 	/opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home/lib/libjli.dylib
+0x00000001ae1d8000 	/usr/lib/libz.1.dylib
+0x00000001ae28f000 	/usr/lib/libSystem.B.dylib
+0x00000001ae289000 	/usr/lib/system/libcache.dylib
+0x00000001ae244000 	/usr/lib/system/libcommonCrypto.dylib
+0x00000001ae26f000 	/usr/lib/system/libcompiler_rt.dylib
+0x00000001ae264000 	/usr/lib/system/libcopyfile.dylib
+0x000000019e508000 	/usr/lib/system/libcorecrypto.dylib
+0x000000019e601000 	/usr/lib/system/libdispatch.dylib
+0x000000019e3bc000 	/usr/lib/system/libdyld.dylib
+0x00000001ae27f000 	/usr/lib/system/libkeymgr.dylib
+0x00000001ae227000 	/usr/lib/system/libmacho.dylib
+0x00000001ad4fe000 	/usr/lib/system/libquarantine.dylib
+0x00000001ae27c000 	/usr/lib/system/libremovefile.dylib
+0x00000001a4f64000 	/usr/lib/system/libsystem_asl.dylib
+0x000000019e48d000 	/usr/lib/system/libsystem_blocks.dylib
+0x000000019e64b000 	/usr/lib/system/libsystem_c.dylib
+0x00000001ae273000 	/usr/lib/system/libsystem_collections.dylib
+0x00000001abf60000 	/usr/lib/system/libsystem_configuration.dylib
+0x00000001aab0a000 	/usr/lib/system/libsystem_containermanager.dylib
+0x00000001adc8e000 	/usr/lib/system/libsystem_coreservices.dylib
+0x00000001a2779000 	/usr/lib/system/libsystem_darwin.dylib
+0x000000029df19000 	/usr/lib/system/libsystem_darwindirectory.dylib
+0x00000001ae280000 	/usr/lib/system/libsystem_dnssd.dylib
+0x000000029df1d000 	/usr/lib/system/libsystem_eligibility.dylib
+0x000000019e648000 	/usr/lib/system/libsystem_featureflags.dylib
+0x000000019e7cf000 	/usr/lib/system/libsystem_info.dylib
+0x00000001ae1e8000 	/usr/lib/system/libsystem_m.dylib
+0x000000019e5b5000 	/usr/lib/system/libsystem_malloc.dylib
+0x00000001a4ec6000 	/usr/lib/system/libsystem_networkextension.dylib
+0x00000001a2bea000 	/usr/lib/system/libsystem_notify.dylib
+0x00000001abf65000 	/usr/lib/system/libsystem_sandbox.dylib
+0x000000029df27000 	/usr/lib/system/libsystem_sanitizers.dylib
+0x00000001ae278000 	/usr/lib/system/libsystem_secinit.dylib
+0x000000019e77c000 	/usr/lib/system/libsystem_kernel.dylib
+0x000000019e7c6000 	/usr/lib/system/libsystem_platform.dylib
+0x000000019e7b9000 	/usr/lib/system/libsystem_pthread.dylib
+0x00000001a6b40000 	/usr/lib/system/libsystem_symptoms.dylib
+0x000000019e4e7000 	/usr/lib/system/libsystem_trace.dylib
+0x000000029df2f000 	/usr/lib/system/libsystem_trial.dylib
+0x00000001ae252000 	/usr/lib/system/libunwind.dylib
+0x000000019e491000 	/usr/lib/system/libxpc.dylib
+0x000000019e368000 	/usr/lib/libobjc.A.dylib
+0x000000019e7ff000 	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+0x00000001b1bf7000 	/usr/lib/swift/libswiftCore.dylib
+0x000000019e761000 	/usr/lib/libc++abi.dylib
+0x000000029c809000 	/usr/lib/libRosetta.dylib
+0x000000019e6ce000 	/usr/lib/libc++.1.dylib
+0x00000001a0052000 	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+0x00000001bb34c000 	/usr/lib/swift/libswiftObjectiveC.dylib
+0x000000029d75a000 	/usr/lib/libswiftPrespecialized.dylib
+0x000000019fcb1000 	/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration
+0x00000001a8d2e000 	/System/Library/PrivateFrameworks/CoreAutoLayout.framework/Versions/A/CoreAutoLayout
+0x00000001ae291000 	/usr/lib/libfakelink.dylib
+0x00000001ae4bb000 	/usr/lib/libcompression.dylib
+0x00000001a4b0a000 	/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork
+0x00000001a8143000 	/System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+0x00000001ae2e5000 	/usr/lib/libarchive.2.dylib
+0x00000001a804f000 	/usr/lib/libDiagnosticMessagesClient.dylib
+0x00000001a24a7000 	/usr/lib/libicucore.A.dylib
+0x00000001a8d78000 	/usr/lib/libxml2.2.dylib
+0x00000001b675c000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+0x00000001abf73000 	/usr/lib/liblangid.dylib
+0x00000001a2aff000 	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+0x00000001b4467000 	/System/Library/Frameworks/Combine.framework/Versions/A/Combine
+0x00000002580c2000 	/System/Library/PrivateFrameworks/CollectionsInternal.framework/Versions/A/CollectionsInternal
+0x000000027f241000 	/System/Library/PrivateFrameworks/ReflectionInternal.framework/Versions/A/ReflectionInternal
+0x00000002800cd000 	/System/Library/PrivateFrameworks/RuntimeInternal.framework/Versions/A/RuntimeInternal
+0x00000001ae294000 	/System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+0x00000001cb1c7000 	/usr/lib/swift/libswiftCoreFoundation.dylib
+0x00000001c806e000 	/usr/lib/swift/libswiftDarwin.dylib
+0x00000001b8486000 	/usr/lib/swift/libswiftDispatch.dylib
+0x00000001cb221000 	/usr/lib/swift/libswiftIOKit.dylib
+0x000000029db91000 	/usr/lib/swift/libswiftSystem.dylib
+0x00000001cb1d9000 	/usr/lib/swift/libswiftXPC.dylib
+0x000000029dbc3000 	/usr/lib/swift/libswift_Builtin_float.dylib
+0x000000029dbc6000 	/usr/lib/swift/libswift_Concurrency.dylib
+0x000000029dc50000 	/usr/lib/swift/libswift_DarwinFoundation1.dylib
+0x000000029dd31000 	/usr/lib/swift/libswift_StringProcessing.dylib
+0x00000001bb350000 	/usr/lib/swift/libswiftos.dylib
+0x00000001a2a7e000 	/System/Library/PrivateFrameworks/CoreServicesInternal.framework/Versions/A/CoreServicesInternal
+0x00000001ae25c000 	/usr/lib/liboah.dylib
+0x00000001a2082000 	/System/Library/Frameworks/Security.framework/Versions/A/Security
+0x00000001ba799000 	/System/Library/PrivateFrameworks/DiskImages.framework/Versions/A/DiskImages
+0x00000001c7b30000 	/System/Library/Frameworks/NetFS.framework/Versions/A/NetFS
+0x00000001a8cf2000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/FSEvents
+0x00000001a2784000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/CarbonCore
+0x00000001a80b7000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Metadata
+0x00000001adc96000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/OSServices.framework/Versions/A/OSServices
+0x00000001ae3dd000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/SearchKit.framework/Versions/A/SearchKit
+0x00000001a6ab9000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/AE.framework/Versions/A/AE
+0x000000019ed49000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/LaunchServices
+0x00000001af7fe000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/DictionaryServices.framework/Versions/A/DictionaryServices
+0x00000001a8d00000 	/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/SharedFileList.framework/Versions/A/SharedFileList
+0x00000001ae472000 	/usr/lib/libapple_nghttp2.dylib
+0x00000001a66d3000 	/usr/lib/libsqlite3.dylib
+0x00000001ba9e1000 	/System/Library/PrivateFrameworks/AppSupport.framework/Versions/A/AppSupport
+0x00000001a801f000 	/System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
+0x00000001a5568000 	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+0x00000001b2929000 	/System/Library/Frameworks/GSS.framework/Versions/A/GSS
+0x00000001b0cf8000 	/System/Library/PrivateFrameworks/InternationalSupport.framework/Versions/A/InternationalSupport
+0x00000001a6a4d000 	/System/Library/PrivateFrameworks/RunningBoardServices.framework/Versions/A/RunningBoardServices
+0x00000001bb2da000 	/System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/StreamingZip
+0x00000001a4ee1000 	/usr/lib/libenergytrace.dylib
+0x00000001a6b49000 	/System/Library/Frameworks/Network.framework/Versions/A/Network
+0x00000001ad526000 	/usr/lib/libbsm.0.dylib
+0x00000001ae22b000 	/usr/lib/system/libkxld.dylib
+0x0000000253923000 	/System/Library/PrivateFrameworks/AppleKeyStore.framework/Versions/A/AppleKeyStore
+0x000000029c4ec000 	/usr/lib/libCoreEntitlements.dylib
+0x0000000275113000 	/System/Library/PrivateFrameworks/MessageSecurity.framework/Versions/A/MessageSecurity
+0x00000001a66b7000 	/System/Library/PrivateFrameworks/ProtocolBuffer.framework/Versions/A/ProtocolBuffer
+0x00000001b7887000 	/System/Library/PrivateFrameworks/SymptomDiagnosticReporter.framework/Versions/A/SymptomDiagnosticReporter
+0x00000001afa42000 	/System/Library/PrivateFrameworks/CrashReporterSupport.framework/Versions/A/CrashReporterSupport
+0x00000001a4ee3000 	/usr/lib/libMobileGestalt.dylib
+0x00000001adc75000 	/System/Library/PrivateFrameworks/AppleFSCompression.framework/Versions/A/AppleFSCompression
+0x00000001ad50e000 	/usr/lib/libcoretls.dylib
+0x00000001af875000 	/usr/lib/libcoretls_cfhelpers.dylib
+0x00000001ae4b4000 	/usr/lib/libpam.2.dylib
+0x00000001af8e7000 	/usr/lib/libxar.1.dylib
+0x00000001af877000 	/System/Library/PrivateFrameworks/APFS.framework/Versions/A/APFS
+0x000000028ab79000 	/System/Library/PrivateFrameworks/SwiftASN1Internal.framework/Versions/A/SwiftASN1Internal
+0x00000001af8f6000 	/usr/lib/libutil.dylib
+0x00000001abf6e000 	/System/Library/PrivateFrameworks/AppleSystemInfo.framework/Versions/A/AppleSystemInfo
+0x00000001ad1f6000 	/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer
+0x00000001aab43000 	/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface
+0x00000001cb08d000 	/System/Library/PrivateFrameworks/LoggingSupport.framework/Versions/A/LoggingSupport
+0x00000001b298c000 	/System/Library/PrivateFrameworks/MobileAsset.framework/Versions/A/MobileAsset
+0x00000001b7897000 	/System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/PowerLog
+0x000000024ce38000 	/System/Library/Frameworks/SwiftData.framework/Versions/A/SwiftData
+0x00000001a4540000 	/System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+0x00000001a8f25000 	/System/Library/PrivateFrameworks/UserManagement.framework/Versions/A/UserManagement
+0x00000001a4a35000 	/usr/lib/libboringssl.dylib
+0x00000001a6b2e000 	/usr/lib/libdns_services.dylib
+0x00000001ca0c4000 	/usr/lib/libquic.dylib
+0x00000001b1b87000 	/usr/lib/libusrtcp.dylib
+0x0000000254715000 	/System/Library/PrivateFrameworks/AtomicsInternal.framework/Versions/A/AtomicsInternal
+0x00000001f0a3a000 	/System/Library/PrivateFrameworks/InternalSwiftProtobuf.framework/Versions/A/InternalSwiftProtobuf
+0x000000029da21000 	/usr/lib/swift/libswiftDistributed.dylib
+0x000000029da4a000 	/usr/lib/swift/libswiftObservation.dylib
+0x000000029db89000 	/usr/lib/swift/libswiftSynchronization.dylib
+0x00000001abf6c000 	/System/Library/PrivateFrameworks/AggregateDictionary.framework/Versions/A/AggregateDictionary
+0x0000000254ea8000 	/System/Library/PrivateFrameworks/BiomeLibrary.framework/Versions/A/BiomeLibrary
+0x00000001d9e49000 	/System/Library/PrivateFrameworks/BiomeStreams.framework/Versions/A/BiomeStreams
+0x00000001d6014000 	/System/Library/PrivateFrameworks/BiomeFoundation.framework/Versions/A/BiomeFoundation
+0x00000001dff0a000 	/System/Library/PrivateFrameworks/BiomePubSub.framework/Versions/A/BiomePubSub
+0x00000001a62cc000 	/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData
+0x00000001bc306000 	/System/Library/PrivateFrameworks/ProactiveSupport.framework/Versions/A/ProactiveSupport
+0x00000001af856000 	/usr/lib/liblzma.5.dylib
+0x00000001b69d3000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+0x00000001ad407000 	/System/Library/PrivateFrameworks/MobileKeyBag.framework/Versions/A/MobileKeyBag
+0x00000001bacfc000 	/System/Library/PrivateFrameworks/InternationalTextSearch.framework/Versions/A/InternationalTextSearch
+0x00000001d2518000 	/System/Library/PrivateFrameworks/SoftwareUpdateCoreSupport.framework/Versions/A/SoftwareUpdateCoreSupport
+0x00000001da8cd000 	/System/Library/PrivateFrameworks/SoftwareUpdateCoreConnect.framework/Versions/A/SoftwareUpdateCoreConnect
+0x00000001ba897000 	/System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery
+0x00000001d210f000 	/System/Library/PrivateFrameworks/MSUDataAccessor.framework/Versions/A/MSUDataAccessor
+0x00000001cd1e9000 	/usr/lib/libbootpolicy.dylib
+0x00000001ba8ae000 	/System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC
+0x00000001d9d15000 	/usr/lib/libFDR.dylib
+0x00000001dfb2b000 	/usr/lib/libamsupport.dylib
+0x000000029c801000 	/usr/lib/libReverseProxyDevice.dylib
+0x000000025324c000 	/System/Library/PrivateFrameworks/AppleDeviceQuerySupport.framework/Versions/A/AppleDeviceQuerySupport
+0x00000001e2bbf000 	/usr/lib/libpartition2_dynamic.dylib
+0x00000001ae44e000 	/System/Library/PrivateFrameworks/AppleSauce.framework/Versions/A/AppleSauce
+0x000000029c38d000 	/usr/lib/libAppleArchive.dylib
+0x00000001adc81000 	/usr/lib/libbz2.1.0.dylib
+0x00000001a814d000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vImage.framework/Versions/A/vImage
+0x00000001b6736000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/vecLib
+0x00000001af92d000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libvMisc.dylib
+0x000000019f249000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib
+0x00000001bacfb000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+0x00000001a8e5f000 	/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo
+0x00000001a5cc2000 	/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync
+0x00000001a16a3000 	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText
+0x00000001ab664000 	/System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+0x00000001b2530000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/ATS
+0x00000001a5e6e000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/HIServices
+0x00000001b0be1000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/PrintCore.framework/Versions/A/PrintCore
+0x00000001b28f2000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/QD.framework/Versions/A/QD
+0x00000001b28ed000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ColorSyncLegacy.framework/Versions/A/ColorSyncLegacy
+0x00000001b2502000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.framework/Versions/A/SpeechSynthesis
+0x00000001a4fa1000 	/System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/SkyLight
+0x00000001ab035000 	/System/Library/PrivateFrameworks/FontServices.framework/libFontParser.dylib
+0x00000001a695c000 	/System/Library/PrivateFrameworks/BaseBoard.framework/Versions/A/BaseBoard
+0x00000001b87ea000 	/System/Library/PrivateFrameworks/BoardServices.framework/Versions/A/BoardServices
+0x00000001ba5bd000 	/System/Library/PrivateFrameworks/BackBoardServices.framework/Versions/A/BackBoardServices
+0x0000000254dc1000 	/System/Library/PrivateFrameworks/BackBoardHIDEventFoundation.framework/Versions/A/BackBoardHIDEventFoundation
+0x00000001a11b4000 	/System/Library/Frameworks/CoreDisplay.framework/Versions/A/CoreDisplay
+0x00000001b0518000 	/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox
+0x00000001ae4b2000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/MetalPerformanceShaders
+0x000000027e2ad000 	/System/Library/PrivateFrameworks/ProDisplayLibrary.framework/Versions/A/ProDisplayLibrary
+0x00000001be39d000 	/System/Library/PrivateFrameworks/IOSurfaceAccelerator.framework/Versions/A/IOSurfaceAccelerator
+0x00000001aab6b000 	/System/Library/Frameworks/Metal.framework/Versions/A/Metal
+0x00000001aab60000 	/System/Library/PrivateFrameworks/IOAccelerator.framework/Versions/A/IOAccelerator
+0x00000001aae78000 	/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia
+0x00000001a4f7c000 	/System/Library/PrivateFrameworks/TCC.framework/Versions/A/TCC
+0x00000001b04d0000 	/System/Library/PrivateFrameworks/WatchdogClient.framework/Versions/A/WatchdogClient
+0x00000001a8584000 	/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+0x00000001b04d2000 	/System/Library/PrivateFrameworks/MultitouchSupport.framework/Versions/A/MultitouchSupport
+0x00000001e29bf000 	/usr/lib/swift/libswiftAccelerate.dylib
+0x00000001cb1a7000 	/usr/lib/swift/libswiftCoreAudio.dylib
+0x00000001e6a07000 	/usr/lib/swift/libswiftCoreMedia.dylib
+0x00000001d8e29000 	/usr/lib/swift/libswiftMetal.dylib
+0x00000001e81ae000 	/usr/lib/swift/libswiftOSLog.dylib
+0x00000001de142000 	/usr/lib/swift/libswiftQuartzCore.dylib
+0x00000001e29b0000 	/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+0x000000029dbab000 	/usr/lib/swift/libswiftVideoToolbox.dylib
+0x00000001cec86000 	/usr/lib/swift/libswiftsimd.dylib
+0x00000001dff68000 	/System/Library/PrivateFrameworks/BiomeStorage.framework/Versions/A/BiomeStorage
+0x000000026f773000 	/System/Library/PrivateFrameworks/IntelligencePlatformLibrary.framework/Versions/A/IntelligencePlatformLibrary
+0x000000027d5ac000 	/System/Library/PrivateFrameworks/PoirotSchematizer.framework/Versions/A/PoirotSchematizer
+0x00000002556f0000 	/System/Library/PrivateFrameworks/BiomeSync.framework/Versions/A/BiomeSync
+0x0000000254e8e000 	/System/Library/PrivateFrameworks/BiomeDSL.framework/Versions/A/BiomeDSL
+0x00000001f88da000 	/System/Library/PrivateFrameworks/FeatureFlags.framework/Versions/A/FeatureFlags
+0x000000027d616000 	/System/Library/PrivateFrameworks/PoirotUDFs.framework/Versions/A/PoirotUDFs
+0x000000027d57b000 	/System/Library/PrivateFrameworks/PoirotSQLite.framework/Versions/A/PoirotSQLite
+0x00000001b8d07000 	/System/Library/PrivateFrameworks/CoreTime.framework/Versions/A/CoreTime
+0x00000001ae2ca000 	/usr/lib/libiconv.2.dylib
+0x00000001ae226000 	/usr/lib/libcharset.1.dylib
+0x000000029dc91000 	/usr/lib/swift/libswift_RegexParser.dylib
+0x0000000256d01000 	/System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/CascadeSets
+0x00000001b2afc000 	/System/Library/PrivateFrameworks/CorePhoneNumbers.framework/Versions/A/CorePhoneNumbers
+0x00000001b02b8000 	/System/Library/PrivateFrameworks/AppleJPEG.framework/Versions/A/AppleJPEG
+0x00000001afc9a000 	/usr/lib/libexpat.1.dylib
+0x00000001b0ab4000 	/System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libPng.dylib
+0x00000001b0ae0000 	/System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libTIFF.dylib
+0x00000001b0bca000 	/System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libGIF.dylib
+0x00000001b02fd000 	/System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libJP2.dylib
+0x00000001af9a8000 	/usr/lib/libate.dylib
+0x00000001b0b70000 	/System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libJPEG.dylib
+0x00000001b0b67000 	/System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libRadiance.dylib
+0x0000000265f51000 	/System/Library/PrivateFrameworks/GPUCompiler.framework/Versions/32023/Libraries/libllvm-flatbuffers.dylib
+0x000000026085d000 	/System/Library/PrivateFrameworks/FramePacing.framework/Versions/A/FramePacing
+0x0000000242982000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libCoreFSCache.dylib
+0x000000026199e000 	/System/Library/PrivateFrameworks/GPUCompiler.framework/Versions/32023/Libraries/libGPUCompilerUtils.dylib
+0x00000001b88b7000 	/System/Library/PrivateFrameworks/GraphicsServices.framework/Versions/A/GraphicsServices
+0x00000001ab9b3000 	/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage
+0x00000001bc492000 	/System/Library/PrivateFrameworks/ASEProcessing.framework/Versions/A/ASEProcessing
+0x00000001ec209000 	/System/Library/PrivateFrameworks/Symbolication.framework/Versions/A/Symbolication
+0x000000027d198000 	/System/Library/PrivateFrameworks/PhotosensitivityProcessing.framework/Versions/A/PhotosensitivityProcessing
+0x0000000280306000 	/System/Library/PrivateFrameworks/SILManager.framework/Versions/A/SILManager
+0x0000000242990000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+0x00000001afecc000 	/System/Library/PrivateFrameworks/GraphVisualizer.framework/Versions/A/GraphVisualizer
+0x00000002429e1000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGLU.dylib
+0x00000002429a4000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGFXShared.dylib
+0x0000000242b70000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGL.dylib
+0x00000002429ad000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGLImage.dylib
+0x00000002429a1000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libCVMSPluginSupport.dylib
+0x000000024298a000 	/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libCoreVMClient.dylib
+0x0000000260768000 	/System/Library/PrivateFrameworks/FontServices.framework/Versions/A/FontServices
+0x00000001afedc000 	/System/Library/PrivateFrameworks/OTSVG.framework/Versions/A/OTSVG
+0x00000001a89a6000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Resources/libFontRegistry.dylib
+0x000000029cd11000 	/usr/lib/libhvf.dylib
+0x0000000279fd0000 	/System/Library/PrivateFrameworks/ParsingInternal.framework/Versions/A/ParsingInternal
+0x000000026076c000 	/System/Library/PrivateFrameworks/FontServices.framework/libXTFontStaticRegistryData.dylib
+0x00000001abeab000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSCore.framework/Versions/A/MPSCore
+0x00000001adbe0000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSImage.framework/Versions/A/MPSImage
+0x00000001ad5b1000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSNeuralNetwork.framework/Versions/A/MPSNeuralNetwork
+0x00000001ad9e9000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSMatrix.framework/Versions/A/MPSMatrix
+0x00000001ad7fe000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSRayIntersector.framework/Versions/A/MPSRayIntersector
+0x00000001ada1b000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSNDArray.framework/Versions/A/MPSNDArray
+0x0000000246b19000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSFunctions.framework/Versions/A/MPSFunctions
+0x0000000246afa000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSBenchmarkLoop.framework/Versions/A/MPSBenchmarkLoop
+0x0000000246b2e000 	/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSHost.framework/Versions/A/MPSHost
+0x000000019f065000 	/System/Library/PrivateFrameworks/MetalTools.framework/Versions/A/MetalTools
+0x00000001d0332000 	/System/Library/PrivateFrameworks/IOAccelMemoryInfo.framework/Versions/A/IOAccelMemoryInfo
+0x00000001de538000 	/System/Library/PrivateFrameworks/kperf.framework/Versions/A/kperf
+0x00000001cb1a3000 	/System/Library/PrivateFrameworks/GPURawCounter.framework/Versions/A/GPURawCounter
+0x00000001b8bf0000 	/System/Library/PrivateFrameworks/CoreSymbolication.framework/Versions/A/CoreSymbolication
+0x00000001cb11a000 	/System/Library/PrivateFrameworks/MallocStackLogging.framework/Versions/A/MallocStackLogging
+0x00000001b8bcd000 	/System/Library/PrivateFrameworks/DebugSymbols.framework/Versions/A/DebugSymbols
+0x00000001dcd9e000 	/System/Library/PrivateFrameworks/OSAnalytics.framework/Versions/A/OSAnalytics
+0x000000025e655000 	/System/Library/PrivateFrameworks/DeviceRecovery.framework/Versions/A/DeviceRecovery
+0x0000000244930000 	/System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/ExtensionFoundation
+0x00000001aff1d000 	/System/Library/PrivateFrameworks/AppServerSupport.framework/Versions/A/AppServerSupport
+0x00000001afd1f000 	/System/Library/PrivateFrameworks/IconServices.framework/Versions/A/IconServices
+0x0000000245c98000 	/System/Library/Frameworks/LightweightCodeRequirements.framework/Versions/A/LightweightCodeRequirements
+0x00000001afb99000 	/System/Library/PrivateFrameworks/PlugInKit.framework/Versions/A/PlugInKit
+0x00000001ad41f000 	/System/Library/PrivateFrameworks/AssertionServices.framework/Versions/A/AssertionServices
+0x00000001afcbf000 	/System/Library/PrivateFrameworks/IconFoundation.framework/Versions/A/IconFoundation
+0x000000026c675000 	/System/Library/PrivateFrameworks/IconRendering.framework/Versions/A/IconRendering
+0x00000001a89f9000 	/System/Library/PrivateFrameworks/CoreUI.framework/Versions/A/CoreUI
+0x000000028027e000 	/System/Library/PrivateFrameworks/SFSymbols.framework/Versions/A/SFSymbols
+0x00000002447eb000 	/System/Library/Frameworks/DeveloperToolsSupport.framework/Versions/A/DeveloperToolsSupport
+0x00000001c23da000 	/System/Library/PrivateFrameworks/RenderBox.framework/Versions/A/RenderBox
+0x00000001ab626000 	/System/Library/PrivateFrameworks/CoreSVG.framework/Versions/A/CoreSVG
+0x00000001b0c58000 	/System/Library/PrivateFrameworks/TextureIO.framework/Versions/A/TextureIO
+0x00000001cb220000 	/usr/lib/swift/libswiftCoreImage.dylib
+0x00000001b0b9c000 	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATSUI.framework/Versions/A/ATSUI
+0x00000001b228f000 	/System/Library/Frameworks/AudioToolbox.framework/Versions/A/AudioToolbox
+0x00000001a12d8000 	/System/Library/PrivateFrameworks/AudioToolboxCore.framework/Versions/A/AudioToolboxCore
+0x00000001b246a000 	/System/Library/PrivateFrameworks/AudioSession.framework/Versions/A/AudioSession
+0x00000001bd6de000 	/System/Library/Frameworks/CoreMIDI.framework/Versions/A/CoreMIDI
+0x00000001b24e9000 	/usr/lib/libAudioStatistics.dylib
+0x00000001aae4f000 	/System/Library/PrivateFrameworks/caulk.framework/Versions/A/caulk
+0x00000001a18d0000 	/System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio
+0x00000001b0a8e000 	/usr/lib/libAudioToolboxUtility.dylib
+0x00000001d1958000 	/usr/lib/swift/libswiftCoreMIDI.dylib
+0x00000001b28fb000 	/System/Library/PrivateFrameworks/perfdata.framework/Versions/A/perfdata
+0x00000001ca1c1000 	/System/Library/PrivateFrameworks/SystemPolicy.framework/Versions/A/SystemPolicy
+0x00000001b27a0000 	/usr/lib/libSMC.dylib
+0x00000001b2909000 	/usr/lib/libperfcheck.dylib
+0x00000002547d5000 	/System/Library/PrivateFrameworks/AudioAnalytics.framework/Versions/A/AudioAnalytics
+0x000000029dc54000 	/usr/lib/swift/libswift_DarwinFoundation2.dylib
+0x000000029dc55000 	/usr/lib/swift/libswift_DarwinFoundation3.dylib
+0x00000001f0737000 	/System/Library/Frameworks/OSLog.framework/Versions/A/OSLog
+0x00000001cb14c000 	/usr/lib/libmis.dylib
+0x00000001afddd000 	/System/Library/PrivateFrameworks/MediaExperience.framework/Versions/A/MediaExperience
+0x00000001b2238000 	/System/Library/PrivateFrameworks/AudioSession.framework/libSessionUtility.dylib
+0x00000001b0bd0000 	/System/Library/PrivateFrameworks/CMCaptureCore.framework/Versions/A/CMCaptureCore
+0x00000001aff2a000 	/usr/lib/libspindump.dylib
+0x00000001b7781000 	/System/Library/Frameworks/CoreBluetooth.framework/Versions/A/CoreBluetooth
+0x00000001ad28b000 	/System/Library/PrivateFrameworks/CoreUtils.framework/Versions/A/CoreUtils
+0x00000001c3101000 	/System/Library/PrivateFrameworks/HID.framework/Versions/A/HID
+0x000000025da52000 	/System/Library/PrivateFrameworks/CoreUtilsExtras.framework/Versions/A/CoreUtilsExtras
+0x000000026c5ca000 	/System/Library/PrivateFrameworks/IO80211.framework/Versions/A/IO80211
+0x00000001b41ba000 	/System/Library/Frameworks/IOBluetooth.framework/Versions/A/IOBluetooth
+0x00000001d8e36000 	/usr/lib/swift/libswiftCompression.dylib
+0x00000002543c3000 	/System/Library/PrivateFrameworks/ArgumentParserInternal.framework/Versions/A/ArgumentParserInternal
+0x00000001afa39000 	/usr/lib/libIOReport.dylib
+0x00000001ad42e000 	/System/Library/Frameworks/SecurityFoundation.framework/Versions/A/SecurityFoundation
+0x000000019fa29000 	/System/Library/PrivateFrameworks/Lexicon.framework/Versions/A/Lexicon
+0x00000001b870b000 	/System/Library/PrivateFrameworks/FrontBoardServices.framework/Versions/A/FrontBoardServices
+0x00000001ad599000 	/usr/lib/libgermantok.dylib
+0x00000001ac097000 	/System/Library/PrivateFrameworks/LinguisticData.framework/Versions/A/LinguisticData
+0x00000001b7989000 	/System/Library/PrivateFrameworks/MediaKit.framework/Versions/A/MediaKit
+0x00000001b78d4000 	/System/Library/Frameworks/DiscRecording.framework/Versions/A/DiscRecording
+0x00000001afcb5000 	/usr/lib/libheimdal-asn1.dylib
+0x00000001bb2b0000 	/System/Library/Frameworks/AudioUnit.framework/Versions/A/AudioUnit
+0x00000001a8cc5000 	/System/Library/Frameworks/OpenDirectory.framework/Versions/A/OpenDirectory
+0x00000001a8cd3000 	/System/Library/Frameworks/OpenDirectory.framework/Versions/A/Frameworks/CFOpenDirectory.framework/Versions/A/CFOpenDirectory
+0x0000000242ef4000 	/System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+0x00000001c40d2000 	/usr/lib/libAccessibility.dylib
+0x000000027031a000 	/System/Library/PrivateFrameworks/IsolatedCoreAudioClient.framework/Versions/A/IsolatedCoreAudioClient
+0x000000028e154000 	/System/Library/PrivateFrameworks/Tightbeam.framework/Versions/A/Tightbeam
+0x0000000259950000 	/System/Library/PrivateFrameworks/CoreAudioOrchestration.framework/Versions/A/CoreAudioOrchestration
+0x00000001e3112000 	/System/Library/PrivateFrameworks/AFKUser.framework/Versions/A/AFKUser
+0x00000001b6a23000 	/System/Library/Frameworks/MediaAccessibility.framework/Versions/A/MediaAccessibility
+0x0000000292373000 	/System/Library/PrivateFrameworks/VideoToolboxParavirtualizationSupport.framework/Versions/A/VideoToolboxParavirtualizationSupport
+0x00000001afc51000 	/System/Library/PrivateFrameworks/AppleVA.framework/Versions/A/AppleVA
+0x00000001b0b62000 	/System/Library/PrivateFrameworks/GPUWrangler.framework/Versions/A/GPUWrangler
+0x00000001b0b42000 	/System/Library/PrivateFrameworks/IOPresentment.framework/Versions/A/IOPresentment
+0x00000001b0b6a000 	/System/Library/PrivateFrameworks/DSExternalDisplay.framework/Versions/A/DSExternalDisplay
+0x000000025421a000 	/System/Library/PrivateFrameworks/AppleMobileFileIntegrity.framework/Versions/A/AppleMobileFileIntegrity
+0x000000029c88e000 	/usr/lib/libTLE.dylib
+0x0000000201a3d000 	/System/Library/PrivateFrameworks/ConfigProfileHelper.framework/Versions/A/ConfigProfileHelper
+0x00000001f684a000 	/usr/lib/libedit.3.dylib
+0x000000027189a000 	/System/Library/PrivateFrameworks/MIL.framework/Versions/A/MIL
+0x00000001d02f5000 	/usr/lib/libncurses.5.4.dylib
+0x00000001ad1c0000 	/System/Library/PrivateFrameworks/CoreEmoji.framework/Versions/A/CoreEmoji
+0x000000019fd45000 	/usr/lib/libCRFSuite.dylib
+0x00000001abf75000 	/System/Library/PrivateFrameworks/CoreNLP.framework/Versions/A/CoreNLP
+0x00000001ad538000 	/usr/lib/libmecab.dylib
+0x00000001ae445000 	/usr/lib/libThaiTokenizer.dylib
+0x00000001b1000000 	/System/Library/PrivateFrameworks/DataDetectorsCore.framework/Versions/A/DataDetectorsCore
+0x00000002447d6000 	/System/Library/Frameworks/DataDetection.framework/Versions/A/DataDetection
+0x00000001ceef6000 	/System/Library/PrivateFrameworks/TextInput.framework/Versions/A/TextInput
+0x00000001f0c02000 	/System/Library/PrivateFrameworks/HIDDisplay.framework/Versions/A/HIDDisplay
+0x00000001b2881000 	/usr/lib/libcups.2.dylib
+0x00000001b2917000 	/System/Library/Frameworks/Kerberos.framework/Versions/A/Kerberos
+0x00000001b2578000 	/usr/lib/libresolv.9.dylib
+0x00000001aff31000 	/System/Library/PrivateFrameworks/Heimdal.framework/Versions/A/Heimdal
+0x00000001bb2af000 	/System/Library/Frameworks/Kerberos.framework/Versions/A/Libraries/libHeimdalProxy.dylib
+0x00000001b297b000 	/System/Library/PrivateFrameworks/CommonAuth.framework/Versions/A/CommonAuth
+0x00000001c3fcd000 	/System/Library/PrivateFrameworks/AXCoreUtilities.framework/Versions/A/AXCoreUtilities
+0x00000001d411b000 	/System/Library/PrivateFrameworks/AttributeGraph.framework/Versions/A/AttributeGraph
+0x000000029c2a7000 	/usr/lib/libAXSafeCategoryBundle.dylib
+0x00000001ad086000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libvDSP.dylib
+0x00000001ae592000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib
+0x00000001ad59c000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLinearAlgebra.dylib
+0x00000001ae48b000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libSparseBLAS.dylib
+0x00000001ae58d000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libQuadrature.dylib
+0x00000001ac09e000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBNNS.dylib
+0x000000019fb3e000 	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libSparse.dylib
+0x000000024429a000 	/System/Library/Frameworks/CoreTransferable.framework/Versions/A/CoreTransferable
+0x00000001b28e0000 	/System/Library/PrivateFrameworks/NetAuth.framework/Versions/A/NetAuth
+0x00000001a8ee4000 	/System/Library/PrivateFrameworks/login.framework/Versions/A/Frameworks/loginsupport.framework/Versions/A/loginsupport
+0x00000001a4385000 	/System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/UIFoundation
+0x00000001ad502000 	/usr/lib/libCheckFix.dylib
+0x00000001a8051000 	/System/Library/PrivateFrameworks/MetadataUtilities.framework/Versions/A/MetadataUtilities
+0x000000026d092000 	/System/Library/PrivateFrameworks/InstalledContentLibrary.framework/Versions/A/InstalledContentLibrary
+0x00000001a2abf000 	/System/Library/PrivateFrameworks/CoreServicesStore.framework/Versions/A/CoreServicesStore
+0x00000001a8d2a000 	/usr/lib/libapp_launch_measurement.dylib
+0x00000001de63f000 	/System/Library/PrivateFrameworks/MobileSystemServices.framework/Versions/A/MobileSystemServices
+0x00000001af8fa000 	/usr/lib/libxslt.1.dylib
+0x00000001ad4c1000 	/System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Versions/A/BackgroundTaskManagement
+0x00000001ba959000 	/usr/lib/libcurl.4.dylib
+0x000000029cac7000 	/usr/lib/libcrypto.46.dylib
+0x000000029d6e7000 	/usr/lib/libssl.48.dylib
+0x00000001ba62f000 	/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP
+0x00000001ba66b000 	/System/Library/PrivateFrameworks/TrustEvaluationAgent.framework/Versions/A/TrustEvaluationAgent
+0x00000001b2595000 	/usr/lib/libsasl2.2.dylib
+0x00000001bd8cb000 	/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa
+0x00000001a2c58000 	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+0x000000025809d000 	/System/Library/PrivateFrameworks/CollectionViewCore.framework/Versions/A/CollectionViewCore
+0x00000001ab620000 	/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/Versions/A/XCTTargetBootstrap
+0x00000001b1052000 	/System/Library/PrivateFrameworks/UserActivity.framework/Versions/A/UserActivity
+0x000000026086a000 	/System/Library/PrivateFrameworks/FrontBoard.framework/Versions/A/FrontBoard
+0x00000002900be000 	/System/Library/PrivateFrameworks/UIIntelligenceSupport.framework/Versions/A/UIIntelligenceSupport
+0x000000024cfa6000 	/System/Library/Frameworks/SwiftUICore.framework/Versions/A/SwiftUICore
+0x0000000296672000 	/System/Library/PrivateFrameworks/WritingTools.framework/Versions/A/WritingTools
+0x00000002954c3000 	/System/Library/PrivateFrameworks/WindowManagement.framework/Versions/A/WindowManagement
+0x00000002605a3000 	/System/Library/PrivateFrameworks/FocusEngine.framework/Versions/A/FocusEngine
+0x000000025e19e000 	/System/Library/PrivateFrameworks/DesignLibrary.framework/Versions/A/DesignLibrary
+0x00000001ab60b000 	/System/Library/PrivateFrameworks/DFRFoundation.framework/Versions/A/DFRFoundation
+0x0000000290cd1000 	/System/Library/PrivateFrameworks/UpdateCycle.framework/Versions/A/UpdateCycle
+0x00000001ab307000 	/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox
+0x00000001b6352000 	/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SpeechRecognition.framework/Versions/A/SpeechRecognition
+0x00000001a8cbb000 	/System/Library/PrivateFrameworks/PerformanceAnalysis.framework/Versions/A/PerformanceAnalysis
+0x00000001b66d9000 	/System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility
+0x000000024df1b000 	/System/Library/Frameworks/Symbols.framework/Versions/A/Symbols
+0x00000002697e3000 	/System/Library/PrivateFrameworks/Gestures.framework/Versions/A/Gestures
+0x00000001c806d000 	/usr/lib/swift/libswiftCoreGraphics.dylib
+0x00000001b711f000 	/usr/lib/swift/libswiftFoundation.dylib
+0x00000002013f9000 	/usr/lib/swift/libswiftSwiftOnoneSupport.dylib
+0x000000029ddc6000 	/usr/lib/swift/libswiftsys_time.dylib
+0x00000001ec9c6000 	/System/Library/PrivateFrameworks/CoreMaterial.framework/Versions/A/CoreMaterial
+0x000000029db0c000 	/usr/lib/swift/libswiftSpatial.dylib
+0x000000029c88b000 	/usr/lib/libSpatial.dylib
+0x000000029c1c5000 	/System/Library/SubFrameworks/UIUtilities.framework/Versions/A/UIUtilities
+0x000000010efec000 	/opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home/lib/server/libjvm.dylib
+0x0000000104f5c000 	/opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home/lib/libjimage.dylib
+0x0000000104fe0000 	/opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home/lib/libjava.dylib
+
+JVMTI agents: none
+
+
+VM Arguments:
+jvm_args: -Dcom.android.sdklib.toolsdir=/Users/officebox/Library/Android/sdk/cmdline-tools/latest 
+java_command: com.android.sdklib.tool.sdkmanager.SdkManagerCli --list
+java_class_path (initial): /Users/officebox/Library/Android/sdk/cmdline-tools/latest/lib/sdkmanager-classpath.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 2                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 8                                         {product} {ergonomic}
+   size_t InitialHeapSize                          = 134217728                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2147483648                                {product} {ergonomic}
+   size_t MinHeapSize                              = 6815736                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5832704                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122929152                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122896384                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseNUMA                                  = false                                     {product} {ergonomic}
+     bool UseNUMAInterleaving                      = false                                     {product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Release file:
+<release file has not been read>
+Environment Variables:
+PATH=/Users/officebox/flutter/flutter/bin:/usr/bin:/bin:/usr/sbin:/sbin
+SHELL=/bin/zsh
+TERM=dumb
+TMPDIR=/var/folders/c7/ysr9yqkj7xx4yzqs75xnprsw0000gn/T/
+
+Active Locale:
+LC_ALL=C
+LC_COLLATE=C
+LC_CTYPE=C
+LC_MESSAGES=C
+LC_MONETARY=C
+LC_NUMERIC=C
+LC_TIME=C
+
+Signal Handlers:
+   SIGSEGV: crash_handler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_ONSTACK|SA_RESTART|SA_SIGINFO, unblocked
+    SIGBUS: crash_handler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGFPE: crash_handler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGPIPE: javaSignalHandler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_RESTART|SA_SIGINFO, blocked
+   SIGXFSZ: javaSignalHandler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_RESTART|SA_SIGINFO, blocked
+    SIGILL: crash_handler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGUSR2: SR_handler in libjvm.dylib, mask=00000000000000000000000000000000, flags=SA_RESTART|SA_SIGINFO, blocked
+    SIGHUP: SIG_IGN, mask=00000000000000000000000000000000, flags=SA_RESTART, blocked
+    SIGINT: SIG_DFL, mask=00000000000000000000000000000000, flags=none, blocked
+   SIGTERM: SIG_DFL, mask=11111111011111110111111111111111, flags=SA_RESTART|SA_SIGINFO, blocked
+   SIGQUIT: UserHandler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_RESTART|SA_SIGINFO, blocked
+   SIGTRAP: crash_handler in libjvm.dylib, mask=11100110000111110111111111111111, flags=SA_RESTART|SA_SIGINFO, unblocked
+
+
+Compilation memory statistics disabled.
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+uname: Darwin 25.3.0 Darwin Kernel Version 25.3.0: Wed Jan 28 20:53:31 PST 2026; root:xnu-12377.91.3~2/RELEASE_ARM64_T8103 arm64
+OS uptime: 0 days 13:14 hours
+rlimit (soft/hard): STACK 8176k/65520k , CORE 0k/infinity , NPROC 1333/2000 , NOFILE 1048576/infinity , AS infinity/infinity , CPU infinity/infinity , DATA infinity/infinity , FSIZE infinity/infinity , MEMLOCK infinity/infinity , RSS infinity/infinity
+load average: 3.08 4.47 5.14
+
+CPU: total 8 (initial active 8) 0x61:0x0:0x1b588bb3:0, fp, asimd, aes, pmull, sha1, sha256, crc32, lse, sha3, sha512
+machdep.cpu.brand_string:Apple M1
+hw.cachelinesize:128
+hw.l1icachesize:131072
+hw.l1dcachesize:65536
+hw.l2cachesize:4194304
+
+Memory: 16k page, physical 8388608k(66112k free), swap 2097152k(823232k free)
+
+vm_info: OpenJDK 64-Bit Server VM (25.0.1) for bsd-aarch64 JRE (25.0.1), built on 2025-09-25T16:16:56Z with clang Apple LLVM 17.0.0 (clang-1700.3.19.1)
+
+END.

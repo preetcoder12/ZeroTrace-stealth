@@ -1,0 +1,18 @@
+{
+    "model": "Pixel 8 Pro",
+    "brand": "google",
+    "manufacturer": "google",
+    "fingerprint": "google/pixel 8 pro/pixel 8 pro:13/TP1A.238229.15:user/release-keys",
+    "serial": "D202F2654504",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "pixel 8 pro",
+    "product": "pixel 8 pro_XX",
+    "androidId": "f89c8394fc6adbd4",
+    "macAddress": "8c:61:46:98:dd:2a",
+    "ssid": "Office_Net",
+    "mccMnc": "44010",
+    "imsi": "310260569141286",
+    "phoneNumber": "+17046357548",
+    "batteryLevel": 99
+}

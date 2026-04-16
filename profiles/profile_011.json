@@ -1,0 +1,18 @@
+{
+    "model": "Nothing Phone 2",
+    "brand": "nothing",
+    "manufacturer": "nothing",
+    "fingerprint": "nothing/nothing phone 2/nothing phone 2:13/TP1A.221227.14:user/release-keys",
+    "serial": "076599E56E13",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "nothing phone 2",
+    "product": "nothing phone 2_XX",
+    "androidId": "934e447555345037",
+    "macAddress": "4c:90:13:95:98:f6",
+    "ssid": "Starbucks",
+    "mccMnc": "23415",
+    "imsi": "310260665838629",
+    "phoneNumber": "+15044906665",
+    "batteryLevel": 55
+}

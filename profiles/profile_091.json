@@ -1,0 +1,18 @@
+{
+    "model": "SM-G998B",
+    "brand": "samsung",
+    "manufacturer": "samsung",
+    "fingerprint": "samsung/smg998b/smg998b:13/TP1A.225282.11:user/release-keys",
+    "serial": "306736D04265",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "smg998b",
+    "product": "smg998b_XX",
+    "androidId": "44b353699f5e4b96",
+    "macAddress": "0c:3b:d0:f4:cd:d3",
+    "ssid": "Office_Net",
+    "mccMnc": "46001",
+    "imsi": "310260689714205",
+    "phoneNumber": "+16141298169",
+    "batteryLevel": 54
+}

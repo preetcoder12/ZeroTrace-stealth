@@ -1,0 +1,18 @@
+{
+    "model": "OnePlus 12",
+    "brand": "oneplus",
+    "manufacturer": "oneplus",
+    "fingerprint": "oneplus/oneplus 12/oneplus 12:13/TP1A.228989.9:user/release-keys",
+    "serial": "D21743B5E28A",
+    "hardware": "qcom",
+    "board": "msm8998",
+    "device": "oneplus 12",
+    "product": "oneplus 12_XX",
+    "androidId": "d38cfdfde9808ae7",
+    "macAddress": "13:ad:43:44:d0:27",
+    "ssid": "Starbucks",
+    "mccMnc": "310260",
+    "imsi": "310260668989410",
+    "phoneNumber": "+18475898877",
+    "batteryLevel": 95
+}
